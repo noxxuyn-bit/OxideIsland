@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noxxuyn-bit.github.io/OxideIsland/sitemap.xml
